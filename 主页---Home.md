@@ -1,3 +1,3 @@
-Welcome to the OI-wiki wiki!
+Welcome to the wiki for **OI Wiki**!
 
-欢迎来到 OI-wiki 的 Wiki 首页！
+欢迎来到 **OI Wiki** 的 Wiki 首页！
