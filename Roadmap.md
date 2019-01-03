@@ -5,6 +5,7 @@
 As 2018 comes to an end, now is the time to look towards the future. We typically look about 6 months, establish a set of themes we want to work towards, and then schedule work each milestone supporting those themes. When planning, we look at potential work from three perspectives:
 
 - **More Topics** : there are many more interesting topics not covered at this moment
+- **Raise the bar on quality**
 - **Code Snippets** : currently we believe detailed codes along with elaboration will enhance the quality
 - **A Rich Ecosystem** : we plan to provide a rich ecosystem of great end-to-end user experience related to competitive programming.
 
