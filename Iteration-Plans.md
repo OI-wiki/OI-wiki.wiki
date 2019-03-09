@@ -1,7 +1,16 @@
-February 2019
+### Long Term Plans
 
-- [Iteration Plan](https://github.com/24OI/OI-wiki/issues/936)
+- Content Completion: [Issue #187](https://github.com/24OI/OI-wiki/issues/187)       
 
-January 2019
+- E-Maxx Translation: [Issue #148](https://github.com/24OI/OI-wiki/issues/148)       
 
-- [Iteration Plan](https://github.com/24OI/OI-wiki/issues/912)
+### Monthly Plans
+
+- February 2019: [Issue #936](https://github.com/24OI/OI-wiki/issues/936)       
+
+- January 2019: [Issue #912](https://github.com/24OI/OI-wiki/issues/912)     
+
+
+---------   
+
+For more information , go to [Issues](https://github.com/24OI/OI-wiki/issues).
