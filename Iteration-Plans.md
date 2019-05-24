@@ -10,7 +10,7 @@
 
 - January 2019: [Issue #912](https://github.com/24OI/OI-wiki/issues/912)     
 
-
+- Summer 2019: [Issue #1212](https://github.com/24OI/OI-wiki/issues/1212)
 ---------   
 
 For more information , go to [Issues](https://github.com/24OI/OI-wiki/issues).
