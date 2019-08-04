@@ -8,7 +8,7 @@
 
 ## 必须遵守的
 
-0. 涉及到目录的更改，需要改动 mkdocs.yml，另外也请注意如果影响到作者信息统计，麻烦更新 [author 字段](https://oi-wiki.org/intro/faq/#_14)。
+0. 涉及到目录的更改，需要改动 mkdocs.yml，另外也请注意如果影响到作者信息统计，麻烦更新 [author 字段](https://oi-wiki.org/intro/faq/#_15)。
 
 1. 我们现在在使用 remark-lint 来自动格式化 markdown 文件，这里面可能有很多无法处理得很到位的地方，参考 [F.A.Q - remark-lint](https://oi-wiki.org/intro/faq/#remark-lint)。**请注意 remark-lint 无法使你的内容完全符合规范，仍需手动遵守以下条目。**
 
