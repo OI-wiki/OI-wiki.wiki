@@ -1,2 +1,2 @@
 ----------
-**Copyright © 2016 - 2019 OI Wiki Team**
+**Copyright © 2016 - 2020 OI Wiki Team**
