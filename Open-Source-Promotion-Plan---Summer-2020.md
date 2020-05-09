@@ -46,7 +46,7 @@
    - 前端开发的相关知识（HTML/CSS/Javascript/Typescript/React）
    - 能使用 Git 进行协作开发
 - 相关的开源软件仓库列表：
-   - https://github.com/OI-wiki/oi-wiki-ng
+   - https://github.com/OI-wiki/gatsby-oiwiki
 
 ### 完善基于 Unified AST 的 markdown 基础设施
 
