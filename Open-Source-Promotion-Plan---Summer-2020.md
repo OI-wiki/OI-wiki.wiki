@@ -14,9 +14,9 @@
 - 项目标题：撰写、完善 OI Wiki 上的内容
 - 项目描述：OI Wiki 是一个编程竞赛知识整合站点，提供有趣又实用的编程竞赛知识以及其他有帮助的内容，帮助广大编程竞赛爱好者更快更深入地学习编程竞赛。然而，算法与数据结构知识迭代更新较快，仍有很多 OI Wiki 尚未涉及的内容。本项目目标是选定若干新颖有趣的 topic，并将其引入 OI Wiki。寻找有趣的 topic 可以参考 [e-maxx-eng](https://cp-algorithms.com/)， [AlgoWiki](https://wiki.algo.is/) 。
 - 项目难度：中
-- 项目社区导师：徐德嘉 ir1d
+- 项目社区导师：ir1d
 - 导师联系方式： sirius.caffrey@gmail.com
-- 合作导师联系方式（选填）：张宇博 Falsyta falsyta@pku.edu.cn
+- 合作导师联系方式（选填）：Falsyta falsyta@pku.edu.cn
 - 项目产出要求：
    - 编写完整而易于理解的文档，能使初学者快速了解到算法或数据结构的主要思想
    - 使用 C / C++ 完整实现所选的算法数据结构
@@ -33,9 +33,9 @@
 - 项目标题：改进前端渲染框架
 - 项目描述：当前，OI Wiki 使用 mkdocs 作为静态页面生成引擎。然而由于 mkdocs 并非专门为 Wiki 类项目设计，因而与我们的需求存在较大差距，此外还难以实现对语法和页面的定制。因此，目前 OI Wiki 正在将前端迁移到基于 React 和 GraphQL 的页面生成框架 Gatsby 上，从而实现对页面的深度定制。目前，我们已经实现了基本的框架代码（见下面的仓库）。然而它还不尽完善，我们希望为它添加更多的功能，覆盖用户的需求。
 - 项目难度：中
-- 项目社区导师：刘文卓 mgt/Enter-tainer
+- 项目社区导师：mgt/Enter-tainer
 - 导师联系方式：mgt@oi-wiki.org
-- 合作导师联系方式（选填）：代小呆 diauweb diauweb@live.com
+- 合作导师联系方式（选填）：diauweb diauweb@live.com
 - 项目产出要求：
    - 与目前编码风格保持一致，尽量以 Typescript 为主要编程语言
    - 完善项目的 Typescript 支持，将部分使用 Javascript 书写的旧代码迁移至 Typescript
@@ -60,7 +60,7 @@
 其次，为了让多人协作的 markdown 文件更整齐，我们采用了 remark-lint 来规范 markdown 中内容的格式。目前 OI Wiki 的格式化工具见下方 linter 仓库，启用的格式化规则见 https://github.com/OI-wiki/OI-wiki/blob/master/.remarkrc ，但是目前的实现还不够完善，比如对于公式两侧添加若干多余的空格、details 语法限制过严等等。我们希望通过这个项目，规范整理 lint 规则。
 
 - 项目难度：中
-- 项目社区导师：徐德嘉 ir1d
+- 项目社区导师：ir1d
 - 导师联系方式： sirius.caffrey@gmail.com
 - 项目产出要求：
    - 尽量自动化导出 LaTeX 的流程
@@ -84,7 +84,7 @@
 - 项目标题：测试数据生成工具
 - 项目描述：在即将上线的新前端中，我们希望能添加一些辅助竞赛选手的实用工具。测试数据生成工具就是其中之一。在解题过程中，选手往往会有自己造一些样例数据的需求，我们希望能设计一个前端工具来简化这一流程。目前有一些类似的工具供参考，如 cyaron，testlib， Tree-Generator （见下方仓库）。
 - 项目难度：中
-- 项目社区导师：陈天宇 
+- 项目社区导师：Billchenchina
 - 导师联系方式：billchenchina2001@gmail.com
 - 项目产出要求：
    - 设计并实现一个测试数据生成工具
