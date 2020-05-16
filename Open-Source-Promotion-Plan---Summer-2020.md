@@ -97,3 +97,21 @@
    - https://github.com/luogu-dev/cyaron
    - https://github.com/MikeMirzayanov/testlib
    - https://github.com/ouuan/Tree-Generator
+
+### 翻译活动
+-  项目标题：OI Wiki 国际化
+-  项目描述：OI Wiki 上收录了大量优质的算法内容，但是他们主要是以中文编写的，会对外国友人的学习造成一定的障碍，因此为了更好的扩大 OI Wiki 的影响力和帮助到更多的人，开展本项目。本项目主要内容为将 OI Wiki 上现有的内容按照格式要求翻译成英文。
+-  项目难度：低
+-  项目社区导师：ksyx
+-  导师联系方式：ksyxmeow@outlook.com
+-  合作导师联系方式（选填）： hi@oi-wiki.org
+-  项目产出要求：
+	- 将部分现有页面（含图片内的中文）翻译成英文
+-  项目技术要求：
+	- 具有一定的英语能力
+	- 能使用 Git 进行协作开发
+	- 熟悉 Markdown 和 MathJax 语法
+	- 热爱算法与数据结构
+	- 具有翻译经验者优先
+- 相关的开源软件仓库列表：
+	- https://github.com/OI-wiki/OI-wiki/
