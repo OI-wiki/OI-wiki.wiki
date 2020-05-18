@@ -12,7 +12,7 @@
 
 ### 撰写、完善 OI Wiki 上的内容 
 - 项目标题：撰写、完善 OI Wiki 上的内容
-- 项目描述：OI Wiki 是一个编程竞赛知识整合站点，提供有趣又实用的编程竞赛知识以及其他有帮助的内容，帮助广大编程竞赛爱好者更快更深入地学习编程竞赛。然而，算法与数据结构知识迭代更新较快，仍有很多 OI Wiki 尚未涉及的内容。本项目目标是选定若干新颖有趣的 topic，并将其引入 OI Wiki。寻找有趣的 topic 可以参考 [e-maxx-eng](https://cp-algorithms.com/)， [AlgoWiki](https://wiki.algo.is/) 。
+- 项目描述：OI Wiki 是一个编程竞赛知识整合站点，提供有趣又实用的编程竞赛知识以及其他有帮助的内容，帮助广大编程竞赛爱好者更快更深入地学习编程竞赛。然而，算法与数据结构知识迭代更新较快，仍有很多 OI Wiki 尚未涉及的内容。本项目目标是选定若干新颖有趣的 topic，并将其引入 OI Wiki。寻找有趣的 topic 可以参考 [e-maxx-eng](https://cp-algorithms.com/)， [AlgoWiki](https://wiki.algo.is/) 等资料 。
 - 项目难度：中
 - 项目社区导师：ir1d
 - 导师联系方式： sirius.caffrey@gmail.com
@@ -35,7 +35,7 @@
 - 项目难度：中
 - 项目社区导师：mgt/Enter-tainer
 - 导师联系方式：mgt@oi-wiki.org
-- 合作导师联系方式（选填）：diauweb diauweb@live.com
+- 合作导师联系方式（选填）：hi@oi-wiki.org
 - 项目产出要求：
    - 与目前编码风格保持一致，尽量以 Typescript 为主要编程语言
    - 完善项目的 Typescript 支持，将部分使用 Javascript 书写的旧代码迁移至 Typescript
@@ -98,7 +98,29 @@
    - https://github.com/MikeMirzayanov/testlib
    - https://github.com/ouuan/Tree-Generator
 
-### 翻译活动
+### 翻译活动（Import）
+
+-  项目标题：OI Wiki 引入计划
+-  项目描述：在 wiki 的编写过程中需要参考大量的外界资料以使得 wiki 质量更高、更为完善及更易读。本项目主要工作内容为参考、翻译外文资料并将其融入 OI Wiki 现有内容中。
+-  项目难度：中
+-  项目社区导师：Marcythm 
+-  导师联系方式：marcythm@gmail.com
+-  合作导师联系方式（选填）：ksyx ksyxmeow@outlook.com
+-  项目产出要求：
+	- 完成部分的参考资料和现有内容的合并工作
+-  项目技术要求：
+	- 具有一定的英语能力
+	- 能使用 Git 进行协作开发
+	- 熟悉 Markdown 和 MathJax 语法
+	- 热爱算法与数据结构
+	- 具有翻译经验者优先
+- 相关的开源软件仓库列表：
+	- https://github.com/OI-wiki/OI-wiki/
+	- https://cp-algorithms.com/
+	- https://wiki.algo.is/
+	- https://opendatastructures.org/ods-cpp.pdf
+
+### 翻译活动（Export）
 -  项目标题：OI Wiki 国际化
 -  项目描述：OI Wiki 上收录了大量优质的算法内容，但是他们主要是以中文编写的，会对外国友人的学习造成一定的障碍，因此为了更好的扩大 OI Wiki 的影响力和帮助到更多的人，开展本项目。本项目主要内容为将 OI Wiki 上现有的内容按照格式要求翻译成英文。
 -  项目难度：中
@@ -115,3 +137,23 @@
 	- 具有翻译经验者优先
 - 相关的开源软件仓库列表：
 	- https://github.com/OI-wiki/OI-wiki/
+
+### 编修、清理、校订 OI Wiki 文档
+
+-  项目标题：编修、清理、校订 OI Wiki 的文档
+-  项目描述：OI Wiki 上收录了大量优质的算法内容，但是仍有相当多的页面在语言表述上较为随意，会对大家学习体验与效果产生一定的影响。本项目希望能将 OI Wiki 上现有的内容按照格式要求进行合理的编修、调整格式、清理、校订。
+-  项目难度：中
+-  项目社区导师：Marcythm 
+-  导师联系方式：marcythm@gmail.com 
+-  合作导师联系方式（选填）： hi@oi-wiki.org
+-  项目产出要求：
+	- 梳理部分现有页面的语言风格及表述
+-  项目技术要求：
+    - 具有文档 / wiki 维护经验
+    - 熟悉 Wiki 语言风格
+	- 能使用 Git 进行协作开发
+	- 熟悉 Markdown 和 MathJax 语法
+	- 热爱算法与数据结构	
+- 相关的开源软件仓库列表：
+	- https://github.com/OI-wiki/OI-wiki/
+
