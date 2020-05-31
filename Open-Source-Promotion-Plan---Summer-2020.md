@@ -15,7 +15,7 @@
 
 ## 需求列表
 
-### 撰写、完善 OI Wiki 上的内容 
+### 1. 撰写、完善 OI Wiki 上的内容 
 - 项目标题：撰写、完善 OI Wiki 上的内容
 - 项目描述：OI Wiki 是一个编程竞赛知识整合站点，提供有趣又实用的编程竞赛知识以及其他有帮助的内容，帮助广大编程竞赛爱好者更快更深入地学习编程竞赛。然而，算法与数据结构知识迭代更新较快，仍有很多 OI Wiki 尚未涉及的内容。本项目目标是选定若干新颖有趣的 topic，并将其引入 OI Wiki。寻找有趣的 topic 可以参考 [e-maxx-eng](https://cp-algorithms.com/)， [AlgoWiki](https://wiki.algo.is/) 等资料 。
 - 项目难度：中
@@ -34,7 +34,7 @@
 - 相关的开源软件仓库列表：
    - https://github.com/OI-wiki/OI-wiki/
 
-### 改进前端渲染框架
+### 2. 改进前端渲染框架
 - 项目标题：改进前端渲染框架
 - 项目描述：当前，OI Wiki 使用 mkdocs 作为静态页面生成引擎。然而由于 mkdocs 并非专门为 Wiki 类项目设计，因而与我们的需求存在较大差距，此外还难以实现对语法和页面的定制。因此，目前 OI Wiki 正在将前端迁移到基于 React 和 GraphQL 的页面生成框架 Gatsby 上，从而实现对页面的深度定制。目前，我们已经实现了基本的框架代码（见下面的仓库）。然而它还不尽完善，我们希望为它添加更多的功能，覆盖用户的需求。
 - 项目难度：中
@@ -55,7 +55,7 @@
 - 相关的开源软件仓库列表：
    - https://github.com/OI-wiki/gatsby-oi-wiki
 
-### 完善基于 Unified AST 的 markdown 基础设施
+### 3. 完善基于 Unified AST 的 markdown 基础设施
 
 - 项目标题：完善基于 Unified AST 的 markdown 基础设施
 - 项目描述：在即将上线的新前端中，为了支持我们的诸多 markdown 自定义语法， OI Wiki 使用 remark 作为 markdown parser，并使用 rehype 生成对应的 html 页面。
@@ -85,7 +85,7 @@
    - https://github.com/OI-wiki/remark-details
    - https://github.com/OI-wiki/remark-math-space
 
-### 测试数据生成工具
+### 4. 测试数据生成工具
 - 项目标题：测试数据生成工具
 - 项目描述：在即将上线的新前端中，我们希望能添加一些辅助竞赛选手的实用工具。测试数据生成工具就是其中之一。在解题过程中，选手往往会有自己造一些样例数据的需求，我们希望能设计一个前端工具来简化这一流程。目前有一些类似的工具供参考，如 cyaron，testlib， Tree-Generator （见下方仓库）。
 - 项目难度：中
@@ -103,7 +103,7 @@
    - https://github.com/MikeMirzayanov/testlib
    - https://github.com/ouuan/Tree-Generator
 
-### 翻译活动（Import）
+### 5. 翻译活动（Import）
 
 -  项目标题：OI Wiki 引入计划
 -  项目描述：在 wiki 的编写过程中需要参考大量的外界资料以使得 wiki 质量更高、更为完善及更易读。本项目主要工作内容为参考、翻译外文资料并将其融入 OI Wiki 现有内容中。
@@ -125,7 +125,7 @@
 	- https://wiki.algo.is/
 	- https://opendatastructures.org/ods-cpp.pdf
 
-### 翻译活动（Export）
+### 6. 翻译活动（Export）
 -  项目标题：OI Wiki 国际化
 -  项目描述：OI Wiki 上收录了大量优质的算法内容，但是他们主要是以中文编写的，会对外国友人的学习造成一定的障碍，因此为了更好的扩大 OI Wiki 的影响力和帮助到更多的人，开展本项目。本项目主要内容为将 OI Wiki 上现有的内容按照格式要求翻译成英文。
 -  项目难度：中
@@ -143,7 +143,7 @@
 - 相关的开源软件仓库列表：
 	- https://github.com/OI-wiki/OI-wiki/
 
-### 编修、清理、校订 OI Wiki 文档
+### 7. 编修、清理、校订 OI Wiki 文档
 
 -  项目标题：编修、清理、校订 OI Wiki 的文档
 -  项目描述：OI Wiki 上收录了大量优质的算法内容，但是仍有相当多的页面在语言表述上较为随意，会对大家学习体验与效果产生一定的影响。本项目希望能将 OI Wiki 上现有的内容按照格式要求进行合理的编修、调整格式、清理、校订。
