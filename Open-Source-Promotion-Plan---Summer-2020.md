@@ -33,6 +33,7 @@
    - 热爱算法与数据结构
 - 相关的开源软件仓库列表：
    - https://github.com/OI-wiki/OI-wiki/
+- License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
 
 ### 2. 改进前端渲染框架
 - 项目标题：改进前端渲染框架
@@ -54,6 +55,7 @@
    - 能使用 Git 进行协作开发
 - 相关的开源软件仓库列表：
    - https://github.com/OI-wiki/gatsby-oi-wiki
+- License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
 
 ### 3. 完善基于 Unified AST 的 markdown 基础设施
 
@@ -84,6 +86,7 @@
    - https://github.com/OI-wiki/linter
    - https://github.com/OI-wiki/remark-details
    - https://github.com/OI-wiki/remark-math-space
+- License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
 
 ### 4. 测试数据生成工具
 - 项目标题：测试数据生成工具
@@ -102,6 +105,7 @@
    - https://github.com/luogu-dev/cyaron
    - https://github.com/MikeMirzayanov/testlib
    - https://github.com/ouuan/Tree-Generator
+- License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
 
 ### 5. 翻译活动（Import）
 
@@ -124,6 +128,7 @@
 	- https://cp-algorithms.com/
 	- https://wiki.algo.is/
 	- https://opendatastructures.org/ods-cpp.pdf
+- License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
 
 ### 6. 翻译活动（Export）
 -  项目标题：OI Wiki 国际化
@@ -142,6 +147,7 @@
 	- 具有翻译经验者优先
 - 相关的开源软件仓库列表：
 	- https://github.com/OI-wiki/OI-wiki/
+- License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
 
 ### 7. 编修、清理、校订 OI Wiki 文档
 
@@ -161,4 +167,4 @@
 	- 热爱算法与数据结构	
 - 相关的开源软件仓库列表：
 	- https://github.com/OI-wiki/OI-wiki/
-
+- License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
