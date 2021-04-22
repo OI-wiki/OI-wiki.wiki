@@ -10,7 +10,7 @@
 
 **Note:**
 - 决定报名之后建议邮件与导师联系并介绍一下自己，最好同时将邮件 cc 给 hi@oi-wiki.org
-- 本次活动 OI Wiki 将使用 Telegram 群组进行协同，建议先注册并加入我们的群组。
+- 本次活动 OI Wiki 将使用 [Telegram](https://t.me/joinchat/GZBn3KbUVbwxODU1) 群组进行协同，建议先注册并加入我们的群组。
 - 在截止日期（6.13）前项目内容是可以灵活调整的，欢迎与我们讨论具体细节。
 
 ## 需求列表
