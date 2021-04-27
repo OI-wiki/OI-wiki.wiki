@@ -184,13 +184,13 @@
 -  导师联系方式：acid@oi-wiki.org
 -  合作导师联系方式（选填）： hi@oi-wiki.org
 -  项目产出要求：
-	- 对经典算法维护 Python 版本的简介实现
+	- 对经典算法维护 Python 版本的简洁实现
 	- 要求可以提交到 Online Judge 进行测试
 -  项目技术要求：
-       - 会使用 Python
-       - 能使用 Git 进行协作开发
-       - 熟悉 Markdown 和 MathJax 语法
-       - 热爱算法与数据结构	
+	- 会使用 Python
+	- 能使用 Git 进行协作开发
+	- 熟悉 Markdown 和 MathJax 语法
+	- 热爱算法与数据结构	
 - 相关的开源软件仓库列表：
 	- https://github.com/OI-wiki/OI-wiki/
 - License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
