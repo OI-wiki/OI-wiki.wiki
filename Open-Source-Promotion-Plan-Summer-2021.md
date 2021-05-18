@@ -251,3 +251,21 @@
    - https://github.com/OI-wiki/gatsby-oi-wiki
    - https://github.com/OI-wiki/OI-wiki/issues/3016
 - License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
+
+### 13. 使用 SVG 优化 OI Wiki 中的图像
+
+- 项目标题：使用 SVG 优化 OI Wiki 中的图像
+- 项目描述：OI Wiki 的算法讲解中使用了许多的图像，现在大多是使用的 PNG 或者 JPG 图片，体积较大，加载缓慢，并且在非原图分辨率下清晰度较差。本项目目标是使用 SVG 重制优化 OI Wiki 中的图像，以增强其清晰度和显示效果。
+- 项目难度：中
+- 项目社区导师：Coelacanthus
+- 导师联系方式：coelacanthus@outlook.com
+- 合作导师联系方式（选填）：
+- 项目产出要求：
+    - 用 SVG 重制优化现有图像
+- 项目技术要求：
+    - 能使用 Git 进行协作开发
+    - 熟悉 TiKz，Adobe AI 或 Inkscape 等 SVG 绘制工具
+    - 热爱算法与数据结构
+- 相关的开源软件仓库列表：
+    - https://github.com/OI-wiki/OI-wiki/
+- License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
