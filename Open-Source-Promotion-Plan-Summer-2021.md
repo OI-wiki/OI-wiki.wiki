@@ -259,7 +259,7 @@
 - 项目难度：中
 - 项目社区导师：Coelacanthus
 - 导师联系方式：coelacanthus@outlook.com
-- 合作导师联系方式（选填）：
+- 合作导师联系方式（选填）：ksyx ksyxmeow@outlook.com
 - 项目产出要求：
     - 用 SVG 重制优化现有图像
 - 项目技术要求：
