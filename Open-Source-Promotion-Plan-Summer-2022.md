@@ -101,7 +101,7 @@ https://unifiedjs.com/learn/guide/create-an-editor/
 - 项目难度：高
 - 项目社区导师：Coelacanthus
 - 导师联系方式：coelacanthus@outlook.com
-- 合作导师联系方式（选填）：
+- 合作导师联系方式（选填）：ksyx ksyx@oi-wiki.org
 - 项目产出要求：
   - 完成基础的文档格式、辅助数据和提交信息的检查
   - 进一步可以添加 CI 和 Git Hook 集成
