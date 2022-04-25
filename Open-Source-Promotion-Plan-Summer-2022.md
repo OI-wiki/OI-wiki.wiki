@@ -76,13 +76,14 @@ https://unifiedjs.com/learn/guide/create-an-editor/
  
 ### 4. 代码格式化插件
 - 项目标题：代码格式化插件
-- 项目描述：支持 python java 等语言的 remark 插件，以及支持对 LaTeX 格式的数学公式进行格式化。目前 OI-Wiki 仓库中使用的代码语言包括 C/C++, Rust, Java, Python 等等，但是我们目前只对 C/C++ 语言编写了格式化插件，调用clang-format进行了格式化。希望你能编写remark插件，来格式化其他的语言。由于LaTeX的语法较为复杂，目前市面上暂时还没有LaTeX公式的格式化器，我们还希望你能编写LaTeX公式的格式化器。
+- 项目目标：支持 python java 等语言的 remark 插件，以及支持对 LaTeX 格式的数学公式进行格式化。
+- 项目描述：目前 OI-Wiki 仓库中使用的代码语言包括 C/C++, Rust, Java, Python 等等，但是我们目前只对 C/C++ 语言编写了格式化插件，调用clang-format进行了格式化。希望你能编写remark插件，来格式化其他的语言。另一方面，由于LaTeX数学公式的语法较为复杂，目前市面上暂时还没有LaTeX公式的格式化器，我们还希望你能编写LaTeX公式的格式化器。
 - 项目难度：高
 - 项目社区导师：mgt
 - 导师联系方式：mgt@oi-wiki.org
 - 合作导师联系方式（选填）：
 - 项目产出要求：
-  - 实现 python java 等编程语言的格式化
+  - 实现 python java 等编程语言的格式化插件
   - 实现数学公式的格式化
   - 协助解决目前项目中存在的 issue
 - 项目技术要求：
@@ -92,8 +93,6 @@ https://unifiedjs.com/learn/guide/create-an-editor/
 - 相关的开源软件仓库列表：
 https://github.com/OI-wiki/OI-wiki/issues/3718
 https://github.com/OI-wiki/remark-clang-format
-https://unifiedjs.com/learn/guide/create-an-editor/
-- License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
  
 ### 5. 格式检查工具
 - 项目标题：格式检查工具
