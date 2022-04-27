@@ -34,19 +34,15 @@
 https://github.com/OI-wiki/OI-wiki/
 - License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
 
-### 2. 优化 OI Wiki 前端渲染框架
-- 项目标题：优化前端渲染框架
-- 项目描述：当前，OI Wiki 使用 mkdocs 作为静态页面生成引擎。然而由于 mkdocs 并非专门为 Wiki 类项目设计，因而与我们的需求存在较大差距，此外还难以实现对语法和页面的定制。因此，目前 OI Wiki 正在将前端迁移到基于 React 和 GraphQL 的页面生成框架 Gatsby 上，从而实现对页面的深度定制。目前，我们已经实现了基本的框架代码（见下面的仓库）。然而它还不尽完善，我们希望为它添加更多的功能，覆盖用户的需求。
+### 2. 统一题目存储格式
+- 项目标题：统一题目存储格式
+- 项目描述：当前，OI Wiki 引用了很多例题、代码和测试数据。为了方便代码在线运行和代码 CI 功能的实现, 我们需要将代码, 测试数据与文档分开存储。本项目需要学生提出一种统一的存储格式, 可以方便代码在线运行, 代码 CI, 多语言代码展示等功能的后续实现。
 - 项目难度：高
 - 项目社区导师：
 - 导师联系方式：
 - 合作导师联系方式（选填）：mgt@oi-wiki.org
 - 项目产出要求：
-  - 协助升级 gatsby 到最新的版本
   - 与目前编码风格保持一致，尽量以 Typescript 为主要编程语言
-  - 优化前端代码，提升在移动设备上的响应速度
-  - 尽可能实现 i18n 功能，为页面及框架提供中英双语支持
-  - 加入用户推荐和投票功能，对用户提交的推荐链接根据 vote 高低的顺序进行展示
   - 协助解决目前项目中存在的 issue
 - 项目技术要求：
   - 前端开发的相关知识（HTML/CSS/Javascript/Typescript/React）
@@ -54,6 +50,7 @@ https://github.com/OI-wiki/OI-wiki/
   - 熟悉 remark 工具链或 gatsby 者优先
 - 相关的开源软件仓库列表：
 https://github.com/OI-wiki/gatsby-oi-wiki
+https://github.com/OI-wiki/OI-wiki/issues/3518
 - License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
 ### 3. OI Wiki VSCode 在线预览工具 
 - 项目标题： 在线编辑工具
