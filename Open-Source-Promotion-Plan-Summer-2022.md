@@ -57,7 +57,7 @@ https://github.com/OI-wiki/gatsby-oi-wiki
 - License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
 ### 3. OI Wiki VSCode 在线预览工具 
 - 项目标题： 在线编辑工具
-- 项目描述：目前，如果想参与 OI Wiki 的编辑，就需要 clone 整个仓库进行构建，我们希望在即将上线的基于 Gatsby 的网站中，支持在线编辑 markdown 文档。由于我们使用了一些 remark 插件，Github 自带的 markdown 预览功能相比之下比较匮乏。
+- 项目描述：目前，如果想参与 OI Wiki 的编辑，就需要 clone 整个仓库进行构建，我们希望在即将上线的基于 Gatsby 的网站中，支持在线编辑 markdown 文档。由于我们使用了一些 remark 插件，Github 自带的 markdown 预览功能相比之下比较匮乏。我们编写了基于 VSCode 插件实现的在线预览插件，希望你在本项目中可以将其完善，提供同步预览等功能。
 - 项目难度：高
 - 项目社区导师：
 - 导师联系方式：
