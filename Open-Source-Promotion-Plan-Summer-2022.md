@@ -52,25 +52,26 @@ https://github.com/OI-wiki/OI-wiki/
 https://github.com/OI-wiki/gatsby-oi-wiki
 https://github.com/OI-wiki/OI-wiki/issues/3518
 - License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
-### 3. OI Wiki VSCode 在线预览工具 
-- 项目标题： 在线编辑工具
-- 项目描述：目前，如果想参与 OI Wiki 的编辑，就需要 clone 整个仓库进行构建，我们希望在即将上线的基于 Gatsby 的网站中，支持在线编辑 markdown 文档。由于我们使用了一些 remark 插件，Github 自带的 markdown 预览功能相比之下比较匮乏。我们编写了基于 VSCode 插件实现的在线预览插件，希望你在本项目中可以将其完善，提供同步预览等功能。
-- 项目难度：高
-- 项目社区导师：
-- 导师联系方式：
-- 项目产出要求：
-  - 与目前编码风格保持一致，尽量以 Typescript 为主要编程语言
-  - 实现在线编辑插件
-  - 协助解决目前项目中存在的 issue
-- 项目技术要求：
-  - 前端开发的相关知识（HTML/CSS/Javascript/Typescript/React）
-  - 能使用 Git 进行协作开发
-  - 熟悉 remark 工具链者优先
-- 相关的开源软件仓库列表：
-https://github.com/OI-wiki/gatsby-oi-wiki
-https://unifiedjs.com/learn/guide/create-an-editor/
-- License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
- 
+
+
+3. OI Wiki VSCode 在线编辑工具
+
+    项目标题： 在线编辑工具
+    项目描述：目前，如果想参与 OI Wiki 的编辑难度较大，如果需要进行复杂编辑还需要在本地克隆整个仓库进行操作。为了简化操作，鼓励更多人参与贡献并生成更符合规范的修改记录，我们决定实现一个在线编辑器。我们决定使用 VSCode 作为项目的基础框架开始开发，希望你在本项目中可以将其完善，提供编辑工作流相关的一系列功能。
+    项目难度：高
+    项目社区导师：
+    导师联系方式：
+    项目产出要求：
+        与目前编码风格保持一致，以 TypeScript 为主要编程语言
+        实现一系列可选方向的编辑工作流功能，如基于 remark 的实时编辑预览、GitHub 登录、修改向导页面等等
+    项目技术要求：
+        前端开发的相关知识（HTML/CSS/ECMAScript/TypeScript）
+        能使用 Git 进行协作开发
+        熟悉 remark 工具链者优先
+        熟悉 VSCode 与其插件开发者优先
+    相关的开源软件仓库列表： https://github.com/OI-wiki/gatsby-oi-wiki
+    License: Apache https://github.com/OI-wiki/gatsby-oi-wiki/blob/master/LICENSE
+
 ### 4. 代码格式化插件
 - 项目标题：代码格式化插件
 - 项目目标：支持 python java 等语言的 remark 插件，以及支持对 LaTeX 格式的数学公式进行格式化。
