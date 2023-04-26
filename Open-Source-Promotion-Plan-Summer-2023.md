@@ -15,9 +15,9 @@
 
 ## [需求列表](https://summer-ospp.ac.cn/org/orgdetail/5003a9d5-4dfa-4568-9d56-4320c68b46f1?lang=zh)
 
-### 0. [撰写、完善 OI Wiki 上的内容](https://summer-ospp.ac.cn/org/prodetail/235000256?list=org&navpage=org)
+### 0. [撰写、完善 OI Wiki 上的算法、数据结构条目](https://summer-ospp.ac.cn/org/prodetail/235000256?list=org&navpage=org)
 - 项目描述：OI Wiki 是一个编程竞赛知识整合站点，提供有趣又实用的编程竞赛知识以及其他有帮助的内容，帮助广大编程竞赛爱好者更快更深入地学习编程竞赛。然而，算法与数据结构知识迭代更新较快，仍有很多 OI Wiki 尚未涉及的内容。本项目目标是选定若干新颖有趣的 topic，并将其引入 OI Wiki。寻找有趣的 topic 可以参考 Issue 中的 Iteration Plan，[e-maxx-eng](https://cp-algorithms.com/)， [AlgoWiki](https://wiki.algo.is/) ，以及 NOI 考纲等资料 。
-- 项目难度：高
+- 项目难度：基础
 - 项目社区导师：Marcythm
 - 导师联系方式：marcythm@gmail.com
 - 合作导师联系方式（选填）：
