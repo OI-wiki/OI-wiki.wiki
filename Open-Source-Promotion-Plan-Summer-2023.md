@@ -87,7 +87,7 @@
   - https://github.com/OI-wiki/OI-wiki
 
 ### 4. [Remark.js 插件：实现 Pymdownx Tabbed 语法](https://summer-ospp.ac.cn/org/prodetail/235000368?list=org&navpage=org)
-- 项目描述：目前 pymdownx 的 tabbed 语法已经在 OI Wiki 的文档中得到了广泛的运用。然而我们基于remark生态编写的周边基础工具链目前并不支持该语法。因此自动格式化机器人和pdf导出工具均无法正确处理这样的情况。为了改变这样的现状，本项目需要学生编写 remarkjs 和 micromark 插件，为 remark 添加该功能的支持。
+- 项目描述：目前 pymdownx 的 tabbed 语法已经在 OI Wiki 的文档中得到了广泛的运用。然而我们基于 remark 生态编写的周边基础工具链目前并不支持该语法。因此自动格式化机器人和pdf导出工具均无法正确处理这样的情况。为了改变这样的现状，本项目需要学生编写 remarkjs 和 micromark 插件，为 remark 添加该功能的支持。
 - 项目难度：高
 - 项目社区导师：mgt
 - 导师联系方式：[mgt@oi-wiki.org](mailto:mgt@oi-wiki.org)
