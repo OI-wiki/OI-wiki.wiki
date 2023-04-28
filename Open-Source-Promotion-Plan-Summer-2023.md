@@ -92,7 +92,7 @@
 - 项目社区导师：mgt
 - 导师联系方式：[mgt@oi-wiki.org](mailto:mgt@oi-wiki.org)
 - 项目产出要求：
-  - 实现可以正确序列化和反序列化pymdownx的tabbed语法的remark插件和micromark插件。支持 [代码块语法](https://squidfunk.github.io/mkdocs-material/reference/content-tabs/#grouping-code-blocks) 即可。学生可参考往年类似项目。
+  - 实现可以正确序列化和反序列化pymdownx的tabbed语法的remark插件和micromark插件。支持 [代码块语法](https://squidfunk.github.io/mkdocs-material/reference/content-tabs/#grouping-code-blocks) 即可。学生可参考往年类似项目: https://github.com/oi-wiki/remark-details 。
 - 项目技术要求
   - 熟悉 typescript 和 remark 生态
   - 熟悉 GitHub 的使用，能与社区成员进行合作
