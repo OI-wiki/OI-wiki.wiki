@@ -69,6 +69,7 @@
   - https://github.com/OI-wiki/OI-Wiki-export
   - https://github.com/OI-wiki/OI-wiki
   - https://github.com/typst/typst
+  - https://github.com/OI-wiki/remark-typst
 
 ### 3. [减轻 PDF 导出的 CI 压力](https://summer-ospp.ac.cn/org/prodetail/235000255?list=org&navpage=org)
 - 项目描述：OI Wiki 现有一个基于 LaTeX 的 PDF 导出工具，但是 LaTeX 有一些不易解决的缺点，其中最为明显的是编译时间长（当前 OI Wiki 全站需要50分钟来编译）。此外，每次 CI 都重新完全构建不仅拖慢了协作进程，加之 GitHub actions 单文件 artifact 也会打成 zip 的现状，会导致 CI artifact 使用频率降低。为此，本项目通过减少 CI artifact 的体积来促进 PDF 版本在导出前得到检查，确保导出质量。在实现时应该注意到修改图片有着相当于修改章节内容的效果。
