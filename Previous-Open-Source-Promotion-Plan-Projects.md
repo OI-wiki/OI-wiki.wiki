@@ -1,4 +1,4 @@
-# “开源软件供应链点亮计划——暑期2023”项目提案
+# [“开源软件供应链点亮计划——暑期2023”项目提案](https://github.com/OI-wiki/OI-wiki/wiki/_Open-Source-Promotion-Plan-Summer-2023)
 
 ## 项目简介
 
@@ -112,7 +112,7 @@
   - https://github.com/OI-wiki/OI-wiki
   - https://github.com/VITA-Group/NeuralLift-360
 
-# 开源之夏 2022 项目提案
+# [开源之夏 2022 项目提案](https://github.com/OI-wiki/OI-wiki/wiki/_Open-Source-Promotion-Plan-Summer-2022)
 
 ## 简介
 今年，中科院软件所与华为 openEuler 项目共同举办了 [“开源软件供应链点亮计划——暑期2022”](https://summer-ospp.ac.cn/#/homepage) 项目。该项目与 Google Summer of Code 形式类似：开源社区提供项目需求并提供导师（mentor），在校学生利用暑期时间进行开发，主办方为顺利完成的项目提供一定额度的奖金。无论 GSoC 还是这次的“点亮计划”，都是一种非常好的开源实践范式，能够有效地增进高校学生对开源的理解、增加与真实社区的接触，并积累宝贵的经验。
@@ -242,7 +242,7 @@ https://github.com/OI-wiki/OI-wiki
 https://github.com/OI-wiki/OI-wiki/issues/3818
 - License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
 
-# “开源软件供应链点亮计划——暑期2021”项目提案
+# [“开源软件供应链点亮计划——暑期2021”项目提案](https://github.com/OI-wiki/OI-wiki/wiki/_Open-Source-Promotion-Plan-Summer-2021)
 
 ## 项目简介
 
@@ -514,7 +514,7 @@ https://github.com/OI-wiki/OI-wiki/issues/3818
     - https://github.com/OI-wiki/OI-wiki/
 - License: CC-BY-SA https://creativecommons.org/licenses/by-sa/4.0/deed.zh
 
-# “开源软件供应链点亮计划——暑期2020”项目提案
+# [“开源软件供应链点亮计划——暑期2020”项目提案](https://github.com/OI-wiki/OI-wiki/wiki/_Open-Source-Promotion-Plan-Summer-2020)
 
 ## 项目简介
 
